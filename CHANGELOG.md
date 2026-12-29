@@ -1,7 +1,11 @@
-﻿# DeskPad Changelog
+# DeskPad Changelog
 
 All notable binary releases for **DeskPad Server Pro (Windows)** and **DeskPad (Android)**.
 
+## v0.7.2 (Android) — 2026-12-29
+### Fixed
+- **Mobile Data Routing Override:** Bound both OkHttp WebSocket sockets and the Fast UDP (29781) DatagramSocket to the phone's local IPv4 address matching the target PC's /24 subnet (e.g. ndis0 USB tethering or p0 hotspot), preventing Android from routing LAN connections out through 4G/cellular (ccmni*).
+- Verified live end-to-end with 4G Mobile Data enabled (10.168.87.12 -> 10.168.87.167:29780, TLS 1.2 + Fast UDP active).
 ## v0.7.1 — 2026-12-29
 ### Fixed
 - **Stale IP After Hotspot/Wi-Fi Switch:** PC server now auto-detects IP changes every 3 seconds and updates the QR code, titlebar, mDNS announcement, and UDP 29782 beacon automatically.
