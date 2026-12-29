@@ -2,6 +2,11 @@
 
 All notable binary releases for **DeskPad Server Pro (Windows)** and **DeskPad (Android)**.
 
+## v0.7.6 (Android) — 2026-12-29
+### Fixed
+- **Full-Screen Keyboard & Gamepad Rotation Crash:** Added ndroid:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden" on MainActivity and ememberSaveable overlay flags so rotating to landscape no longer destroys the activity, drops the connection, or kicks you back to portrait.
+- **Gamepad Upgrades:** Upgraded LB/RB shoulder buttons from single-tap to true press-and-hold, added visual pressed feedback & haptics, added BackHandler to exit cleanly, and auto-releases any held keys on exit.
+- **Full-Screen Keyboard:** Added BackHandler for clean exit back to the remote screen.
 ## v0.7.5 — 2026-12-29
 ### Improved
 - **Silent Automatic In-Place Updates (Windows):** In-app updates now ask once for Windows admin permission (unas), close the running app automatically, install silently with no setup wizard, and relaunch the updated app automatically.
