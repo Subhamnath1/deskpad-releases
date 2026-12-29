@@ -2,6 +2,13 @@
 
 All notable binary releases for **DeskPad Server Pro (Windows)** and **DeskPad (Android)**.
 
+## v0.7.3 — 2026-12-29
+### Fixed (Internet Speed, Stability & Connection Reliability)
+- **Stopped 4G/Hotspot Discovery Flood (Android):** Discovery now strictly ignores cellular/VPN interfaces (ccmni*, mnet*, pdp*, wwan*, 	un*), binds UDP 29782 beacons and TCP fallback probes directly to real LAN interfaces, pauses sweeping once any PC is found (chunk size 8, 25ms yield, 30s backoff), and stops discovery completely while connected.
+- **Eliminated Stale Connection Glitches (Android):** Added monotonic connectionGen token so old onFailure/onClosed callbacks can never overwrite a new connection attempt, replaced hardcoded /24 matching with true CIDR prefix matching, and added ConnectivityManager 
+etwork.bindSocket(...) to override cellular routing on Wi-Fi, hotspot, and USB tethering.
+- **Quieted PC mDNS Traffic (Windows):** Raised periodic mDNS multicast announce from 6s to 45s, rate-limited replies to max 1/s (unicast only), and silenced announcements while a phone is connected.
+- **Fixed Screen Stream Thread Crash & UI Version Strings (Windows):** Joined any previous screen-stream thread before restarting, fixed the double- (v0.7.1) update pill typo, and unified Windows & Android versions to 0.7.3.
 ## v0.7.2 (Android) — 2026-12-29
 ### Fixed
 - **Mobile Data Routing Override:** Bound both OkHttp WebSocket sockets and the Fast UDP (29781) DatagramSocket to the phone's local IPv4 address matching the target PC's /24 subnet (e.g. ndis0 USB tethering or p0 hotspot), preventing Android from routing LAN connections out through 4G/cellular (ccmni*).
