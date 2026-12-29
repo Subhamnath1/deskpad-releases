@@ -2,6 +2,12 @@
 
 All notable binary releases for **DeskPad Server Pro (Windows)** and **DeskPad (Android)**.
 
+## v0.8.1 (Android Signed Release) — 2026-12-29
+### Security & Packaging
+- **Official Release-Signed APK:** Built with `isDebuggable = false` and signed with a dedicated **4,096-bit RSA (`SHA384withRSA`)** release keystore (v1 + v2 + v3 signing enabled).
+- **Smaller Binary:** Reduced APK size from `41.02 MB` (debug) to `34.31 MB` (release).
+- **One-Time Migration Note:** If you have an older debug-signed DeskPad build (`<= v0.8.0`) installed, uninstall it once before installing `v0.8.1`. All future signed releases will update in-place seamlessly.
+- **Certificate SHA-256:** `79:0D:6F:4C:CA:F4:F9:BE:5F:00:7C:C4:69:9C:12:0D:41:0F:2E:49:99:3F:28:E1:17:A3:15:37:EB:EB:1B:CD`
 ## v0.8.0 (Android) — 2026-12-29
 ### Major Upgrade (55+ Improvements)
 - **Full-Screen Keyboard & Mouse:** 4 themes (Obsidian Lime, Midnight Blue, Crimson Cyber, Classic Slate), live Customize drawer, split ratio slider (60%–82%), mouse left/right swap & hide toggle, F1–F12 row toggle, quick macro bar (Undo, Redo, Copy, Paste, Cut, All, Alt+Tab, Win+D, TaskMgr), arrow keys toggle, key spacing/roundness/font scale, keypress glow, double-tap sticky modifier lock, key repeat on hold (Backspace, Space, arrows).
