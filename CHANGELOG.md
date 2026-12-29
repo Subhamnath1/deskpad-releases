@@ -2,6 +2,12 @@
 
 All notable binary releases for **DeskPad Server Pro (Windows)** and **DeskPad (Android)**.
 
+## v0.7.5 — 2026-12-29
+### Improved
+- **Silent Automatic In-Place Updates (Windows):** In-app updates now ask once for Windows admin permission (unas), close the running app automatically, install silently with no setup wizard, and relaunch the updated app automatically.
+- **Reliable Boot Autostart (Windows):** Moved startup registration to HKLM\Software\Microsoft\Windows\CurrentVersion\Run with --autostart so DeskPad Server Pro starts quietly in the system tray on every PC boot.
+- **UI Polish (Windows):** Fixed _ mnemonic rendering on labels (Advanced Settings & Updates, Appearance & Behavior, Refresh IP & QR).
+- **Updater Safety (Android):** Quietly stays up to date if a release has no Android APK asset.
 ## v0.7.4 — 2026-12-29
 ### Added
 - **Plain In-App Updater (Android):** Automatic silent startup check, compact one-tap update banner on Home, and clean **App Updates** card in More with live download progress bar and native APK installer (FileProvider). No links shown and no URL editor.
