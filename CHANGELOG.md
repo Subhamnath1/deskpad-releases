@@ -2,6 +2,11 @@
 
 All notable binary releases for **DeskPad Server Pro (Windows)** and **DeskPad (Android)**.
 
+## v0.8.3 (Android Signed Release) — 2026-12-29
+### Major Redesign — Interactive Spotlight Tutorials & Onboarding
+- **Real Spotlight Coach-Marks:** Dimmed overlay with transparent rounded cutout shining directly onto the real live controls (trackpad, Hold/mouse buttons, feature dock, monitor button, F1–F12 keyboard, side mouse, customize icons, left stick, RT trigger, aim stick) with animated radar rings, marching dashed neon border, smart portrait/landscape positioning, segmented progress bar, slide transitions, and confetti celebration bursts.
+- **8 Bespoke 2.5D Interactive Practice Simulations:** Neon-comet trailing cursor swipe, physical 2.5D Hold button with `0° → 360°` charge ring, extruded 2.5D mechanical `CTRL` keycap (`×2 Tap` → `LOCKED`), glowing `F1–F12` sweep, 4-quadrant `W/A/S/D` stick challenge, analog `RT` trigger pressure meter (`0% → 100%`), and mini screen zoom.
+- **Animated Interactive Onboarding:** Replaced old static text cards (and outdated `0.3.0.exe` copy) with a 4-stage interactive animated welcome tour (encrypted Phone↔PC wave link, tap-to-pair radar discovery, draggable neon mini-trackpad, and animated keyboard/thumbstick preview).
 ## v0.8.2 (Android Signed Release) — 2026-12-29
 ### Upgraded
 - **Animated Interactive Tutorials:** Replaced static tutorial cards with animated gesture demos (cursor swipe, hold ripple, analog stick tilt, double-tap ripple) plus a live interactive practice stage where users perform each action themselves (`Nice! Got it ✓`).
