@@ -1,7 +1,11 @@
-# DeskPad Changelog
+﻿# DeskPad Changelog
 
 All notable binary releases for **DeskPad Server Pro (Windows)** and **DeskPad (Android)**.
 
+## v0.7.1 — 2026-12-29
+### Fixed
+- **Stale IP After Hotspot/Wi-Fi Switch:** PC server now auto-detects IP changes every 3 seconds and updates the QR code, titlebar, mDNS announcement, and UDP 29782 beacon automatically.
+- **Discovery Source IP Priority:** Android discovery now always prefers the real UDP sender IP (pkt.address.hostAddress) over the JSON payload field so stale IPs can never block connections.
 ## v0.7.0 — 2026-12-29
 ### Fixed
 - **QR Code Scanning:** Switched PC QR encoding to `Ecc::LOW` with larger module size, crisp quiet zone, and click-to-enlarge; upgraded Android QR scanner with `FORMAT_QR_CODE` filtering, `1280×720` analysis, tap-to-focus, torch toggle, zoom toggle (`1×/1.5×/2×`), and auto-retry.
@@ -28,3 +32,4 @@ All notable binary releases for **DeskPad Server Pro (Windows)** and **DeskPad (
 - Zero-copy `CreateDIBSection` binary push live screen streaming (`opcode 0x2`) with pinch-to-zoom (`1×–5×`), inverse coordinate mapping, and FNV-1a static-frame skip.
 - Added **Hibernate (S4)** support across PC and Android (`v0.5.1`).
 - Added in-app WinHTTP updater with SHA-256 verification (`v0.3.0`).
+
