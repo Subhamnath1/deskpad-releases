@@ -2,6 +2,15 @@
 
 All notable binary releases for **DeskPad Server Pro (Windows)** and **DeskPad (Android)**.
 
+## v1.0.0 — 2026-12-29 (Major Milestone Release)
+### Fixed
+- **Shift Symbol Keys (`/` → `?` & full ANSI punctuation):** Pressing `Shift` on the keyboard now dynamically swaps all number and symbol key legends (`1→!`, `2→@`, `3→#`, `4→$`, `5→%`, `6→^`, `7→&`, `8→*`, `9→(`, `0→)`, `-→_`, `=→+`, `[→{`, `]→}`, `\→|`, `;→:`, `'→"`, `,→<`, `.→>`, `/→?`, `` `→~ ``) with subtle top-right secondary legends, and sends the exact shifted Unicode symbol reliably on every keyboard layout.
+- **Sidebar Bottom Anchoring (Windows):** Ensured the `SERVER: ONLINE` status card and `Pause Server` button stay cleanly visible without clipping.
+### Added — Skins & Upgrades (Both Platforms)
+- **32 Android Skins:** Expanded to **8 App skins** (`Arctic`, `Volt`, `Midnight`, `Emerald`, `Sunset`, `Cyber Purple`, `Rose Gold`, `Graphite OLED`), **8 Touchpad skins** (added `Sunset`, `Matrix`), **8 Keyboard skins** (added `Sakura Pink`, `Retro Cream`, `Matrix Green`, `Arctic Frost`), and **8 Controller skins** (added `Gold Elite`, `Cyberpunk`, `Crimson Fury`, `Emerald Viper`) with live color swatch dots in Settings!
+- **8 Distinct Windows PC Skins:** Hand-tuned palettes for `Fluent Light`, `Midnight Dark`, `Emerald Studio`, `Royal Indigo`, `Nordic Frost`, `Cyberpunk Dark`, `Warm Amber`, and `OLED Pitch Black` with live switching.
+- **Quick Snip Macro (Android):** Added `Snip` (`Win+Shift+S`) to the keyboard macro bar.
+- **PC Keyboard Shortcuts (Windows):** Added `F5` (refresh IP & QR), `Ctrl+L` (clear activity log), and `Ctrl+Shift+Q` (Zen QR mode) alongside `F11`, `Ctrl+R`, `Ctrl+P`, `Ctrl+S`, and `Ctrl+1..7`.
 ## v0.8.3 (Android Signed Release) — 2026-12-29
 ### Major Redesign — Interactive Spotlight Tutorials & Onboarding
 - **Real Spotlight Coach-Marks:** Dimmed overlay with transparent rounded cutout shining directly onto the real live controls (trackpad, Hold/mouse buttons, feature dock, monitor button, F1–F12 keyboard, side mouse, customize icons, left stick, RT trigger, aim stick) with animated radar rings, marching dashed neon border, smart portrait/landscape positioning, segmented progress bar, slide transitions, and confetti celebration bursts.
