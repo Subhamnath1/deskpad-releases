@@ -2,6 +2,9 @@
 
 All notable binary releases for **DeskPad Server Pro (Windows)** and **DeskPad (Android)**.
 
+## v0.8.2 (Android Signed Release) — 2026-12-29
+### Upgraded
+- **Animated Interactive Tutorials:** Replaced static tutorial cards with animated gesture demos (cursor swipe, hold ripple, analog stick tilt, double-tap ripple) plus a live interactive practice stage where users perform each action themselves (`Nice! Got it ✓`).
 ## v0.8.1 (Android Signed Release) — 2026-12-29
 ### Security & Packaging
 - **Official Release-Signed APK:** Built with `isDebuggable = false` and signed with a dedicated **4,096-bit RSA (`SHA384withRSA`)** release keystore (v1 + v2 + v3 signing enabled).
