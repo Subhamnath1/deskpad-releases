@@ -2,6 +2,12 @@
 
 All notable binary releases for **DeskPad Server Pro (Windows)** and **DeskPad (Android)**.
 
+## v0.7.4 — 2026-12-29
+### Added
+- **Plain In-App Updater (Android):** Automatic silent startup check, compact one-tap update banner on Home, and clean **App Updates** card in More with live download progress bar and native APK installer (FileProvider). No links shown and no URL editor.
+### Improved
+- **Clean Plain Updater UI (Windows):** Removed the update URL box, changelog link, and About URL so updates are handled cleanly in one click with plain status text.
+- Fixed stale 0.4.0 version badge on Android's More tab (now reads the real app version dynamically).
 ## v0.7.3 — 2026-12-29
 ### Fixed (Internet Speed, Stability & Connection Reliability)
 - **Stopped 4G/Hotspot Discovery Flood (Android):** Discovery now strictly ignores cellular/VPN interfaces (ccmni*, mnet*, pdp*, wwan*, 	un*), binds UDP 29782 beacons and TCP fallback probes directly to real LAN interfaces, pauses sweeping once any PC is found (chunk size 8, 25ms yield, 30s backoff), and stops discovery completely while connected.
