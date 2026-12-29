@@ -2,6 +2,13 @@
 
 All notable binary releases for **DeskPad Server Pro (Windows)** and **DeskPad (Android)**.
 
+## v0.8.0 (Android) — 2026-12-29
+### Major Upgrade (55+ Improvements)
+- **Full-Screen Keyboard & Mouse:** 4 themes (Obsidian Lime, Midnight Blue, Crimson Cyber, Classic Slate), live Customize drawer, split ratio slider (60%–82%), mouse left/right swap & hide toggle, F1–F12 row toggle, quick macro bar (Undo, Redo, Copy, Paste, Cut, All, Alt+Tab, Win+D, TaskMgr), arrow keys toggle, key spacing/roundness/font scale, keypress glow, double-tap sticky modifier lock, key repeat on hold (Backspace, Space, arrows).
+- **Console Controller / Gamepad:** 4 skins (Xbox Carbon, DualSense Blue, Neon Joy, Stealth OLED), 3 layout modes (Pro Dual-Stick, Classic D-Pad, FPS Shooter), 4 one-tap game presets (FPS, Racing, Platformer, MOBA), Turbo rapid-fire, analog stick deadzone/size/aim sensitivity/invert Y, button scale, opacity, D-pad & key-hint toggles, and 15-input remapping.
+- **Interactive Tutorials:** Branded multi-step walkthroughs for Control, Full-Screen Keyboard, and Controller (auto-show first time, ? button to replay).
+- **Settings & Persistence:** All new options persisted in DataStore, haptic strength selector (Off/Subtle/Strong), Replay All Tutorials, and Reset Customization to Defaults.
+- **Note:** Windows server stays on 0.7.7 (independent platform update detection).
 ## v0.7.7 — 2026-12-29
 ### Upgraded
 - **Full-Screen Keyboard & Mouse (Android):** Added a dedicated top function row (Esc, F1–F12, PrtSc, Del), bottom arrow cluster, full-height responsive mechanical keycaps filling 100% of the screen, and immersive landscape mode (status/nav bars hidden).
