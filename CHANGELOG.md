@@ -2,6 +2,12 @@
 
 All notable binary releases for **DeskPad Server Pro (Windows)** and **DeskPad (Android)**.
 
+## v0.7.7 — 2026-12-29
+### Upgraded
+- **Full-Screen Keyboard & Mouse (Android):** Added a dedicated top function row (Esc, F1–F12, PrtSc, Del), bottom arrow cluster, full-height responsive mechanical keycaps filling 100% of the screen, and immersive landscape mode (status/nav bars hidden).
+- **Console Controller / Gamepad (Android):** Redesigned with LT/LB/RB/RT shoulder triggers & bumpers (LT/RT default to Right/Left mouse click), center SELECT/HOME/START bridge, draggable Left Analog Stick (WASD), sculpted Cross D-Pad, color-coded Y/X/B/A diamond buttons, and Right Aim/Camera Analog Stick (smooth mouse look), plus customizable mapping for all 15 inputs.
+- **Force-Update Popup (Android & Windows):** Non-dismissible **Update Required** modal ensures users always stay on the latest version (with live download progress bar and automatic silent install on Windows).
+- **Independent Platform Update Checks (Android & Windows):** Both updaters now inspect /releases?per_page=10 and match their own .apk/.exe assets cleanly.
 ## v0.7.6 (Android) — 2026-12-29
 ### Fixed
 - **Full-Screen Keyboard & Gamepad Rotation Crash:** Added ndroid:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden" on MainActivity and ememberSaveable overlay flags so rotating to landscape no longer destroys the activity, drops the connection, or kicks you back to portrait.
